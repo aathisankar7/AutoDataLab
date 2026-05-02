@@ -1,0 +1,23 @@
+# Environments
+venv/
+venv311/
+.env
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+generated_code.py
+viz_code.py
+
+# Data & Output
+data.csv
+*.csv
+output.png
+*.png
+*.jpg
+*.jpeg
+
+# OS
+.DS_Store
